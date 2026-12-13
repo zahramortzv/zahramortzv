@@ -1,6 +1,4 @@
 
-# Hi, I'm Zahra! 👋
-
 ### Front-End Developer | React Developer
 
 I’m a Front-End Developer passionate about building modern, responsive, and user-friendly web applications.
@@ -26,24 +24,6 @@ I enjoy turning ideas into interactive experiences and continuously improving my
 
 ---
 
-## 🌱 Currently Learning
-
-- Improving my React skills and application architecture
-- Exploring Next.js and TypeScript
-- Writing clean, reusable, and maintainable code
-
----
-
-## 📌 Featured Projects
-
-*Coming soon — I'm working on projects to showcase my skills.*
-
----
-
-## 📫 Let's Connect
-
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:zahramortazavi23@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/zahramortzv/)
 
 ---
 
